@@ -1,0 +1,22 @@
+; Willow Valley 0.6.3 - Godot 4.4.1 .NET
+config_version=5
+[application]
+config/name="Willow Valley"
+config/version="0.6.6-alpha"
+config/description="A quiet world that grows on its own"
+run/main_scene="res://Game/Main.tscn"
+config/features=PackedStringArray("4.4", "C#", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+[dotnet]
+project/assembly_name="WillowValley"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.09, 0.13, 0.13, 1)
+textures/default_filters/use_nearest_mipmap_filter=false

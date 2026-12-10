@@ -1,0 +1,13 @@
+.godot/
+.mono/
+.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+build/
+*.user
+
+dist/
+release-logs/
+*.userprefs
